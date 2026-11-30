@@ -1,6 +1,6 @@
 [versions]
 cpd-gradle = "3.5"
-checkstyle = "14.4.0"
+checkstyle = "14.5.0"
 dokka = "2.3.0"
 jackson = "2.23.0"
 jacoco = "0.8.16"
