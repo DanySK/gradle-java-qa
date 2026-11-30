@@ -1,3 +1,9 @@
+## [1.205.0](https://github.com/DanySK/gradle-java-qa/compare/1.204.0...1.205.0) (2026-11-30)
+
+### Dependency updates
+
+* **api-deps:** update dependency com.puppycrawl.tools:checkstyle to v14.5.0 ([#1744](https://github.com/DanySK/gradle-java-qa/issues/1744)) ([cc225b3](https://github.com/DanySK/gradle-java-qa/commit/cc225b390d87b0cd59929958cc5e29b8940d8947))
+
 ## [1.204.0](https://github.com/DanySK/gradle-java-qa/compare/1.203.0...1.204.0) (2026-11-27)
 
 ### Dependency updates
