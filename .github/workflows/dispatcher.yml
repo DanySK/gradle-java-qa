@@ -29,7 +29,7 @@ jobs:
     steps:
       - name: Checkout
         uses: DanySK/action-checkout@e9de212326294d8149a4bd74c85db6c6bc2b6da3 # 0.2.31
-      - uses: DanySK/build-check-deploy-gradle-action@3172448c901458b160013a3370c48ff84ba14bec # 4.0.54
+      - uses: DanySK/build-check-deploy-gradle-action@26ec7d06953ccaa851ff420a562be1050939d450 # 4.1.0
         with:
           build-command: true
           check-command: ./gradlew check
