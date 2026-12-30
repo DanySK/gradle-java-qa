@@ -1,3 +1,41 @@
+## [1.206.0](https://github.com/DanySK/gradle-java-qa/compare/1.205.0...1.206.0) (2026-12-30)
+
+### Dependency updates
+
+* **api-deps:** update dependency com.puppycrawl.tools:checkstyle to v14.6.0 ([#1812](https://github.com/DanySK/gradle-java-qa/issues/1812)) ([814f50d](https://github.com/DanySK/gradle-java-qa/commit/814f50df42c61f1789925903b0df34c341a7aa7c))
+* **api-deps:** update dependency net.sourceforge.pmd:pmd-java to v7.31.0 ([#1813](https://github.com/DanySK/gradle-java-qa/issues/1813)) ([0af8cff](https://github.com/DanySK/gradle-java-qa/commit/0af8cffbe63efb352c4b0e1f73e46cd906e4a27f))
+* **core-deps:** update cpd.gradle to v4 ([a9b5761](https://github.com/DanySK/gradle-java-qa/commit/a9b5761016c92e821cabfdaac1b8309f8548393f))
+* **deps:** update dependency com.fasterxml.jackson:jackson-bom to v2.23.1 ([#1794](https://github.com/DanySK/gradle-java-qa/issues/1794)) ([3c59729](https://github.com/DanySK/gradle-java-qa/commit/3c5972986b5a8ed452d1a45ca416ac8e877a794b))
+* **deps:** update dependency org.danilopianini.multi-jvm-test-plugin to v4.5.15 ([#1757](https://github.com/DanySK/gradle-java-qa/issues/1757)) ([1edf055](https://github.com/DanySK/gradle-java-qa/commit/1edf055e1a9dfaeb239c2a45f0606023faca7370))
+* **deps:** update dependency org.danilopianini.multi-jvm-test-plugin to v4.5.16 ([#1780](https://github.com/DanySK/gradle-java-qa/issues/1780)) ([a9f553d](https://github.com/DanySK/gradle-java-qa/commit/a9f553db4c3341d87b622e0e38a224c853809798))
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#1758](https://github.com/DanySK/gradle-java-qa/issues/1758)) ([b649155](https://github.com/DanySK/gradle-java-qa/commit/b6491556bea6183200862e90a05fd50fce1dfb46))
+* **deps:** update dependency org.jetbrains.kotlin.jvm to v2.5.0 ([#1749](https://github.com/DanySK/gradle-java-qa/issues/1749)) ([2848eec](https://github.com/DanySK/gradle-java-qa/commit/2848eec261ab1888b34b26ff354288e0be9363c8))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1755](https://github.com/DanySK/gradle-java-qa/issues/1755)) ([fcceec1](https://github.com/DanySK/gradle-java-qa/commit/fcceec1679940f9b9ca2ec0015c043fa0ef7bc1a))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#1790](https://github.com/DanySK/gradle-java-qa/issues/1790)) ([19f166e](https://github.com/DanySK/gradle-java-qa/commit/19f166eed1de9da0355ca3b595f51455f9e37298))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#1792](https://github.com/DanySK/gradle-java-qa/issues/1792)) ([eb6ef9b](https://github.com/DanySK/gradle-java-qa/commit/eb6ef9b07a2c07df986e6792c2ec4940e92e8a58))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([#1800](https://github.com/DanySK/gradle-java-qa/issues/1800)) ([754f742](https://github.com/DanySK/gradle-java-qa/commit/754f7427681985a8af0d5cd773f2abf2d03bbbb7))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#1802](https://github.com/DanySK/gradle-java-qa/issues/1802)) ([e6de3c6](https://github.com/DanySK/gradle-java-qa/commit/e6de3c646f28199e77cfd439524c5fd7584f1e85))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#1810](https://github.com/DanySK/gradle-java-qa/issues/1810)) ([848d9bc](https://github.com/DanySK/gradle-java-qa/commit/848d9bca705ec33ae4d1aa875b9924b8be26d612))
+* **deps:** update gradle to v9.9.4 ([#1781](https://github.com/DanySK/gradle-java-qa/issues/1781)) ([020cd9e](https://github.com/DanySK/gradle-java-qa/commit/020cd9e4093db9a43ea4c394a198c32e2771fc03))
+* **deps:** update kotest to v6.3.0 ([#1796](https://github.com/DanySK/gradle-java-qa/issues/1796)) ([9613a16](https://github.com/DanySK/gradle-java-qa/commit/9613a16d31ca4d6d006afcac95d1bdfb16ddf7f1))
+* **deps:** update node.js to 26.14 ([#1753](https://github.com/DanySK/gradle-java-qa/issues/1753)) ([e9ca465](https://github.com/DanySK/gradle-java-qa/commit/e9ca4651833e4057a8286ee2faf74738c2fc75c3))
+* **deps:** update node.js to 26.15 ([#1777](https://github.com/DanySK/gradle-java-qa/issues/1777)) ([485e1bc](https://github.com/DanySK/gradle-java-qa/commit/485e1bc40d54d6f3d09c874b31b055715d201677))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1759](https://github.com/DanySK/gradle-java-qa/issues/1759)) ([02a5b5b](https://github.com/DanySK/gradle-java-qa/commit/02a5b5bf9699c0aa81889ed8d980f1389cb01ea5))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#1748](https://github.com/DanySK/gradle-java-qa/issues/1748)) ([52979d6](https://github.com/DanySK/gradle-java-qa/commit/52979d6ee599161b4759cf548cfc4231ccb8ea59))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#1782](https://github.com/DanySK/gradle-java-qa/issues/1782)) ([77cc991](https://github.com/DanySK/gradle-java-qa/commit/77cc991b52f7a3edbe1e52ef1760ae3a64f5605a))
+* **deps:** update plugin publishoncentral to v9.4.0 ([#1798](https://github.com/DanySK/gradle-java-qa/issues/1798)) ([4f846b6](https://github.com/DanySK/gradle-java-qa/commit/4f846b66afec674b60163827904bc98d27bd96f1))
+
+### Bug Fixes
+
+* **release:** change tags so that they are compatible with the Gradle Plugin Portal ([f4b252f](https://github.com/DanySK/gradle-java-qa/commit/f4b252f68daa042a195c55ec7a3049b6d6a0a4ff))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1746](https://github.com/DanySK/gradle-java-qa/issues/1746)) ([fc1a911](https://github.com/DanySK/gradle-java-qa/commit/fc1a911128f1e3298116236e0ba842c243b294da))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.53 ([#1804](https://github.com/DanySK/gradle-java-qa/issues/1804)) ([3b755b5](https://github.com/DanySK/gradle-java-qa/commit/3b755b523e23ce46bd879c5819997451fff17df7))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.54 ([#1806](https://github.com/DanySK/gradle-java-qa/issues/1806)) ([4dad9f6](https://github.com/DanySK/gradle-java-qa/commit/4dad9f68e120fab74e0744ae1dce504a5609b256))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.1.0 ([#1808](https://github.com/DanySK/gradle-java-qa/issues/1808)) ([831b86f](https://github.com/DanySK/gradle-java-qa/commit/831b86f6018aec7007eb5887bad130834c1eee93))
+
 ## [1.205.0](https://github.com/DanySK/gradle-java-qa/compare/1.204.0...1.205.0) (2026-11-30)
 
 ### Dependency updates
