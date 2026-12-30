@@ -189,14 +189,14 @@ abstract class JavaQAPlugin : Plugin<Project> {
                     toolVersion = pmdVersion
                 }
                 tasks.register("cpdJavaCheck", Cpd::class) { cpd ->
-                    cpd.language = "java"
+                    cpd.language.set("java")
                     cpd.source = project.extensions.findByType<JavaPluginExtension>()
                         ?.sourceSets
                         ?.flatMap { it.allSource }
                         ?.map { project.fileTree(it) { fileTree -> fileTree.include("**/*.java") } }
                         ?.fold(files().asFileTree, FileTree::plus)
                         ?: files().asFileTree
-                    cpd.minimumTokenCount = 100
+                    cpd.minimumTokenCount.set(100)
                     cpd.ignoreFailures = false
                     tasks.findByName("check")?.dependsOn(this)
                 }
