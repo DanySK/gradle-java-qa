@@ -8,7 +8,7 @@ konf = "1.1.2"
 kotlin = "2.5.0"
 kotest = "6.3.0"
 multi-jvm = "4.5.16"
-pmd = "7.30.0"
+pmd = "7.31.0"
 spotbugs = "4.10.5"
 spotbugs-gradle = "6.5.15"
 
