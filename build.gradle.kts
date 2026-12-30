@@ -27,7 +27,7 @@ class ProjectInfo {
     val vcsUrl = "$website.git"
     val scm = "scm:git:$website.git"
     val pluginImplementationClass = "$group.javaqa.JavaQAPlugin"
-    val tags = listOf("java", "static analysis", "quality assurance", "qa", "style", "bugs")
+    val tags = listOf("java", "static-analysis", "quality-assurance", "qa", "style", "bugs")
 }
 val info = ProjectInfo()
 
